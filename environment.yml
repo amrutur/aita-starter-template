@@ -1,0 +1,40 @@
+# The course environment. Create it from the repository's top folder:
+#
+#     conda env create -f environment.yml
+#     conda activate mycourse
+#     python -m ipykernel install --user --name mycourse --display-name "My course"
+#
+# After changing this file:  conda env update -f environment.yml --prune
+#
+# Instructor: rename "mycourse" here and in README.md, and add the course's
+# packages. Keep this file the same as the one in your instructor repository,
+# and paste it into AI-TA (Course -> Settings -> Python environment).
+name: mycourse
+channels:
+  - conda-forge
+  - nodefaults
+dependencies:
+  - python=3.12
+  - pip
+
+  # JupyterLab and notebook tools
+  - jupyterlab>=4.5,<5
+  - ipykernel
+  - ipywidgets
+  - jupyterlab-git      # the Git panel in JupyterLab
+  - nbstripout          # keeps notebook outputs out of commits
+  - git
+  - gh                  # GitHub sign-in from the terminal: gh auth login
+
+  # The course's libraries
+  - numpy
+  - pandas
+  - matplotlib
+
+  # Testing, for your own package in src/
+  - pytest
+
+  - pip:
+      - jupyterlab-aita>=0.2.0  # the AI-TA tutor panel (right sidebar)
+      - -e .                    # your own package, src/course_kit
+      - ./course-settings       # JupyterLab settings for the course (see the folder)

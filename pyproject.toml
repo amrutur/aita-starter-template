@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+# Your package: code from the labs that is worth keeping moves here.
+# Rename it when you know what it does (and rename src/course_kit too).
+name = "course-kit"
+version = "0.1.0"
+description = "Code from my course labs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
