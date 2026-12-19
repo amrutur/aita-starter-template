@@ -6,9 +6,10 @@
 #
 # After changing this file:  conda env update -f environment.yml --prune
 #
-# Instructor: rename "mycourse" here and in README.md, and add the course's
-# packages. Keep this file the same as the one in your instructor repository,
-# and paste it into AI-TA (Course -> Settings -> Python environment).
+# Instructor: when AI-TA makes your starter from this template, it puts the
+# course's kernel name here and in README.md (from Course -> Settings ->
+# Python environment). Add the course's packages below, and keep this file
+# the same as the one in your instructor repository.
 name: mycourse
 channels:
   - conda-forge
