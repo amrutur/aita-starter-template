@@ -1,7 +1,7 @@
 # My course
 
 > **Instructor:** this is the AI-TA starter template. AI-TA copies it into your course's GitHub organisation as `<prefix>-starter` (*Course → Settings → GitHub → Create the starter repository*), and each student gets a private copy of that. Before students make their copies:
-> 1. Add your course's packages to `environment.yml`, and keep it the same as the one in your instructor repository. AI-TA has already put the course's name and kernel name into this README and `environment.yml`; if you copied this template by hand, change the placeholder names (the title, and the environment name in section 3) yourself.
+> 1. Add your course's packages to `environment.yml`. It is the course's only environment file: you and your TAs build your environment from it too. AI-TA has already put the course's name and kernel name into this README and `environment.yml`; if you copied this template by hand, change the placeholder names (the title, and the environment name in section 3) yourself.
 > 2. Add helper code students should start from in `src/course_kit/` (rename it if you like), and data in `data/`.
 > 3. Delete this box.
 >

@@ -8,8 +8,8 @@
 #
 # Instructor: when AI-TA makes your starter from this template, it puts the
 # course's kernel name here and in README.md (from Course -> Settings ->
-# Python environment). Add the course's packages below, and keep this file
-# the same as the one in your instructor repository.
+# Python environment). Add the course's packages below. This is the course's
+# only environment file: the staff build their environment from it too.
 name: mycourse
 channels:
   - conda-forge
