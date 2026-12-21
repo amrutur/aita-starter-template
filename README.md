@@ -47,7 +47,7 @@ AI-TA makes your own private copy of this repository. Only you and the course st
    cd <course>-<your-github-username>
    ```
 
-   If Git asks you to sign in, run `gh auth login` after section 3 and choose *GitHub.com → HTTPS → Login with a web browser*.
+   If Git asks you to sign in, run `gh auth login` after section 3, choose *GitHub.com → HTTPS → Login with a web browser*, and answer **Yes** to *Authenticate Git with your GitHub credentials*. If you were already signed in to `gh`, run `gh auth setup-git` instead.
 
 ## 3. Create the course environment
 
@@ -91,7 +91,7 @@ Work on the `main` branch. Commit often, and push at the end of every session. I
 
 1. Save the notebook. Under *Changed*, press **+** next to each file to save in Git. They move to *Staged*.
 2. Type a short summary at the bottom, such as "Lab 1: first plots", and press **Commit**.
-3. Press the **push** button (the cloud with an up arrow). If it fails, run `gh auth login` in a terminal once, then push again.
+3. Press the **push** button (the cloud with an up arrow). If it fails, run `gh auth login` in a terminal once (or `gh auth setup-git` if you are already signed in), then push again.
 
 The same from a terminal:
 
@@ -116,4 +116,5 @@ Your repository is a copy of the course's starter, not linked to it, so `git pul
 - Read the last lines of the error; then ask on the course page, with the error text and your operating system.
 - `Found conflicts!` or `UnsatisfiableError`: the `conda` you are running is probably not Miniforge's. Run `conda info`: *base environment* should be a `miniforge3` folder. If not, install Miniforge as in section 1, open a new terminal, and try again.
 - `CondaValueError: prefix already exists`: the environment is already there. Bring it up to date with `conda env update -f environment.yml --prune`.
+- `git clone` or `git push` says *repository not found*, though you can open your repository on GitHub: Git is using a GitHub login your laptop saved earlier for another account (on a Mac, in the keychain). Run `gh auth setup-git`, then forget the old login with `printf "protocol=https\nhost=github.com\n\n" | git credential reject`, and try again.
 - If a notebook says *Kernel not found*, choose **My course**. If it isn't listed, run the `ipykernel` line from section 3 again.
